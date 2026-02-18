@@ -1083,5 +1083,12 @@
     "location": {
       "url": "https://lightning-debrid.com"
     }
+  },
+   {
+    "name": "Lightning Faucet",
+    "service": "Free Bitcoin rewards and provably fair gaming platform with AI agent wallet infrastructure",
+    "location": {
+      "url": "https://lightningfaucet.com"
+    }
   }
 ]
